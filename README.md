@@ -1,8 +1,32 @@
-<img width="5120" height="2880" alt="さんとぴ1" src="https://github.com/user-attachments/assets/67b8058b-421d-4930-91f0-8e2f94a37274" />
-<img width="5120" height="2880" alt="さんとぴ2" src="https://github.com/user-attachments/assets/a41dfd42-e9e3-4525-99c2-6fadba3e3ddd" />
-<img width="5120" height="2880" alt="さんとぴ3" src="https://github.com/user-attachments/assets/391bdf7f-ab17-41fe-a722-5a0d9383c2aa" />
-<img width="5120" height="2880" alt="さんとぴ4" src="https://github.com/user-attachments/assets/e1b3c2a3-ebfa-4742-bec6-1725dd120c30" />
-<img width="5120" height="2880" alt="さんとぴ5" src="https://github.com/user-attachments/assets/0ed06ec5-8111-4841-aad7-4a8451634b87" />
+<img width="5120" height="2880" alt="さんとぴ1" src="https://github.com/user-attachments/assets/0f054609-735f-4d60-8bf2-351944178977" />
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**こだわった歌詞。**
+<img width="5120" height="2880" alt="さんとぴ２" src="https://github.com/user-attachments/assets/37d8e7b5-9804-42f5-b20d-a54a5c712f41" />
+
+シンプルだけど、高級感あるアニメーション。そして高機能。
+</td>
+<td width="50%" valign="top">
+
+**今日の気分はこれ！**
+<img width="5120" height="2880" alt="さんとぴ３" src="https://github.com/user-attachments/assets/275cae1b-840c-4a26-9a28-b3fac0fbd1f9" />
+
+カスタム性を強化。さまざまなところまでカスタムできます。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**聴いた時間を記録し、シェア。**
+<img width="5120" height="2880" alt="さんとぴ４" src="https://github.com/user-attachments/assets/f4d2e5c7-5854-4712-90ed-79b9a12bb649" />
+
+
+いろんなアプリで聴いた時間を記録し、共有できます。
+</td>
+</tr>
+</table>
 
 # 概要
 さんとぴメディアコントロールは、デバイスで再生中のメディアをコントロールしたり、歌詞をみたり、聴いた時間を記録しレポートにできるアプリです。
